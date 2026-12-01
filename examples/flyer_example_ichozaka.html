@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>第87回 坂の日｜ひばり台いちょう坂商店会（架空）</title>
+<style>
+/* 柱：①坂マップ（店が坂に並ぶ）②「第87回 坂の日」の通し番号 ③からし×墨 */
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;height:297mm}
+body{font-family:"Noto Sans CJK JP",sans-serif;color:#1f1d1a;background:#fff}
+.sheet{position:relative;width:210mm;height:297mm;overflow:hidden;background:#fff}
+:root{--k:#1f1d1a;--m:#d9a21b}
+
+.org{position:absolute;top:13mm;left:16mm;font-size:4mm;font-weight:700;letter-spacing:.18em}
+.org span{font-weight:400;margin-left:3mm;color:#5d5850}
+
+.no{position:absolute;top:24mm;left:16mm;font-family:"Noto Serif CJK JP",serif;font-weight:900;
+  font-size:11mm;letter-spacing:.05em}
+.no b{color:var(--m);font-size:15mm}
+.title{position:absolute;top:40mm;left:13mm;font-family:"Noto Serif CJK JP",serif;font-weight:900;
+  font-size:52mm;line-height:1;letter-spacing:-.02em}
+.sub{position:absolute;top:95mm;left:16mm;font-family:"Noto Serif CJK JP",serif;font-weight:700;font-size:9mm;
+  letter-spacing:.12em;background:var(--k);color:#fff;padding:1.6mm 4mm}
+
+.motto{position:absolute;top:24mm;right:16mm;writing-mode:vertical-rl;font-family:"Noto Serif CJK JP",serif;
+  font-weight:700;font-size:6mm;letter-spacing:.1em;color:var(--k)}
+
+.when{position:absolute;top:110mm;left:16mm;display:flex;align-items:baseline;gap:4mm}
+.when .d{font-weight:900;font-size:13mm;letter-spacing:.02em}
+.when .d small{font-size:7mm}
+.when .t{font-weight:700;font-size:7mm}
+.when .r{font-size:4.2mm;border:.35mm solid var(--k);padding:.6mm 2mm;font-weight:700}
+
+.map{position:absolute;left:0;top:124mm;width:210mm;height:122mm;overflow:visible}
+
+.foot{position:absolute;left:0;right:0;bottom:0;height:51mm;background:var(--k);color:#fff;
+  padding:7mm 16mm 0;display:grid;grid-template-columns:1fr 1fr;column-gap:10mm}
+.foot h3{font-size:4mm;letter-spacing:.2em;color:var(--m);margin-bottom:2mm}
+.foot p{font-size:4.3mm;line-height:1.65}
+.foot .big{font-weight:700;font-size:5mm}
+.foot .who{grid-column:1/-1;margin-top:4mm;padding-top:3mm;border-top:.3mm solid #5d5850;
+  font-size:4.2mm;display:flex;justify-content:space-between}
+.demo{position:absolute;right:6mm;top:5mm;font-size:2.6mm;color:#9a948a}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="org">ひばり台いちょう坂商店会<span>毎月第2日曜は坂の日</span></div>
+  <div class="no">第<b>87</b>回</div>
+  <div class="title">坂の日</div>
+  <div class="sub">歳末スタンプ福引</div>
+  <div class="motto">坂の上まで、ようおいで。</div>
+
+  <div class="when">
+    <div class="d">12<small>月</small>13<small>日（日）</small></div>
+    <div class="t">10:00〜15:00</div>
+    <div class="r">小雨決行</div>
+  </div>
+
+  <!-- 坂マップ：駅（左下）から大いちょう（右上）へ -->
+  <svg class="map" viewBox="0 0 210 122" font-family="Noto Sans CJK JP, sans-serif">
+    <!-- 坂の断面 -->
+    <polygon points="0,122 0,104 196,30 210,30 210,122" fill="#f3e6c2"/>
+    <polyline points="0,104 196,30 210,30" fill="none" stroke="#1f1d1a" stroke-width="1"/>
+    <!-- 駅 -->
+    <rect x="6" y="94" width="20" height="8" fill="#1f1d1a"/>
+    <text x="16" y="99.6" font-size="3.6" fill="#fff" text-anchor="middle" font-weight="700">ひばり台駅</text>
+    <text x="16" y="91" font-size="2.8" text-anchor="middle" fill="#5d5850">北口</text>
+    <!-- 大いちょう -->
+    <g transform="translate(192,30)">
+      <rect x="-1.6" y="-14" width="3.2" height="14" fill="#1f1d1a"/>
+      <path d="M0,-12 L-19,-34 A29,29 0 0 1 19,-34 Z" fill="#d9a21b"/>
+      <path d="M0,-12 L0,-41" stroke="#fff" stroke-width=".8"/>
+    </g>
+    <text x="171" y="12" font-size="4.2" font-weight="900" text-anchor="end" font-family="Noto Serif CJK JP, serif">大いちょう</text>
+    <text x="171" y="17.5" font-size="3.2" text-anchor="end" fill="#5d5850">ここで福引</text>
+
+    <!-- 店（★はスタンプの店） -->
+    <g font-size="3.3">
+      <!-- x, y on slope: y = 104 - x*0.3776 -->
+      <g transform="translate(36,90.4)"><circle r="2.4" fill="#d9a21b" stroke="#1f1d1a" stroke-width=".5"/><text x="0" y="8" text-anchor="middle">青果ふじい</text><text x="0" y="12" text-anchor="middle" font-size="2.6" fill="#7a5a00">焼きいも</text></g>
+      <g transform="translate(55,83.2)"><circle r="1.4" fill="#1f1d1a"/><text x="0" y="-4" text-anchor="middle" font-size="2.8">たなか金物店</text></g>
+      <g transform="translate(73,76.4)"><circle r="2.4" fill="#d9a21b" stroke="#1f1d1a" stroke-width=".5"/><text x="0" y="8" text-anchor="middle">もめん豆腐 吉野屋</text></g>
+      <g transform="translate(91,69.6)"><circle r="1.4" fill="#1f1d1a"/><text x="0" y="-4" text-anchor="middle" font-size="2.8">手芸の店 いと</text></g>
+      <g transform="translate(108,63.2)"><circle r="2.4" fill="#d9a21b" stroke="#1f1d1a" stroke-width=".5"/><text x="0" y="8" text-anchor="middle">サイクル坂本</text></g>
+      <g transform="translate(124,57.2)"><circle r="1.4" fill="#1f1d1a"/><text x="0" y="-4" text-anchor="middle" font-size="2.8">くすりの松田</text></g>
+      <g transform="translate(139,51.5)"><circle r="2.4" fill="#d9a21b" stroke="#1f1d1a" stroke-width=".5"/><text x="0" y="8" text-anchor="middle">喫茶モカ坂</text></g>
+      <g transform="translate(153,46.2)"><circle r="1.4" fill="#1f1d1a"/><text x="0" y="-4" text-anchor="middle" font-size="2.8">はなや結</text></g>
+      <g transform="translate(167,40.9)"><circle r="2.4" fill="#d9a21b" stroke="#1f1d1a" stroke-width=".5"/><text x="0" y="8" text-anchor="middle">坂上ベーカリー</text><text x="0" y="12" text-anchor="middle" font-size="2.6" fill="#7a5a00">甘酒ふるまい</text></g>
+      <g transform="translate(180,36)"><circle r="1.4" fill="#1f1d1a"/><text x="-2" y="-4" text-anchor="end" font-size="2.8">そば処 大いちょう</text></g>
+    </g>
+
+    <!-- 凡例 -->
+    <g transform="translate(16,26)" font-size="3.4">
+      <circle cx="2.4" cy="-1.2" r="2.4" fill="#d9a21b" stroke="#1f1d1a" stroke-width=".5"/>
+      <text x="7" y="0">スタンプの店（5軒）</text>
+      <text x="0" y="7" font-size="3" fill="#5d5850">坂の下から上まで、ぜんぶで約400m</text>
+    </g>
+  </svg>
+
+  <div class="foot">
+    <div>
+      <h3>あそびかた</h3>
+      <p>坂の店<span class="big">5軒</span>でスタンプを集めて、<br>坂の上の大いちょうの下で<span class="big">福引</span>。</p>
+    </div>
+    <div>
+      <h3>ふるまい</h3>
+      <p>青果ふじいの<span class="big">焼きいも</span><br>坂上ベーカリーの<span class="big">甘酒</span>（先着200名）</p>
+    </div>
+    <div class="who"><span>主催　ひばり台いちょう坂商店会</span><span>TEL 012-345-6789（喫茶モカ坂内）</span></div>
+  </div>
+  <div class="demo">※架空の商店会によるデモです</div>
+</div>
+</body>
+</html>

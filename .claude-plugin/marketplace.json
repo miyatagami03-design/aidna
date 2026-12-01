@@ -1,0 +1,11 @@
+{
+  "name": "aidna",
+  "owner": { "name": "Brand DNA" },
+  "plugins": [
+    {
+      "name": "aidna",
+      "source": "./",
+      "description": "チラシの「AIっぽさ」を測り、消し、その組織らしいチラシをHTMLで作るスキル集"
+    }
+  ]
+}

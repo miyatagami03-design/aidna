@@ -1,0 +1,7 @@
+{
+  "name": "aidna",
+  "description": "チラシの「AIっぽさ」を測り、消し、その組織らしいチラシをHTMLで作るスキル集（aidna-check / aidna-fix / aidna-profile）",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["design", "flyer", "japanese", "ai-detection", "brand"]
+}
