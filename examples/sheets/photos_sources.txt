@@ -1,0 +1,8 @@
+写真はすべて Unsplash（unsplash.com）の無料写真です。Unsplashライセンスで、商用利用可・クレジット表記は任意。
+pan_bread.jpg       https://unsplash.com/photos/rsWZ-P9FbQ4
+pan_shelf.jpg       https://unsplash.com/photos/go3DT3PpIw4
+lab_bench.jpg       https://images.unsplash.com/photo-1602052577122-f73b9710adba
+soccer_ball.jpg     https://images.unsplash.com/photo-1579952363873-27f3bade9f55
+factory_lathe.jpg   https://images.unsplash.com/photo-1666634157070-6fd830fb5672
+factory_milling.jpg https://images.unsplash.com/photo-1740209475472-aa7d280f7452
+※架空の組織のお試し用です。実在の店や工場の写真ではありません。

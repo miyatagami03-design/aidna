@@ -144,6 +144,12 @@ A4たて
 
 ---
 
+## お試し用の架空シート
+
+[examples/sheets/](examples/sheets/) に、業種の違う架空の組織のらしさシートが4つあります（町のパン屋、大学の研究室、少年サッカークラブ、町工場）。
+それぞれに「スキルを使わない版」と「使う版」のプロンプトもあるので、比べて試せます。
+写真は Unsplash の無料写真を使いました。出どころは [photos_sources.txt](examples/sheets/photos_sources.txt) にあります（写真そのものは含めていません）。
+
 ## 同梱フォント
 
 aidna-profile には、無料フォント5書体（Zen Maru Gothic / M PLUS Rounded 1c / Dela Gothic One / Shippori Mincho B1 / Klee One、いずれも SIL Open Font License 1.1）を、よく使う漢字に絞って同梱しています。らしさシートの「文字の感じ」に合わせて、見出しの書体を選びます。詳しくは [skills/aidna-profile/fonts/README.md](skills/aidna-profile/fonts/README.md)。
