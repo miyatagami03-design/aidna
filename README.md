@@ -5,6 +5,7 @@
 
 | スキル | できること |
 |---|---|
+| **aidna** | 入口。`/aidna` と打つと、下の3つから選べる |
 | **aidna-check** | チラシ画像の「AIっぽさ」を1〜5点で採点し、どこが効いているかを指摘する |
 | **aidna-fix** | AIっぽい要素を取り除いて、HTMLで作り直す |
 | **aidna-profile** | 組織の「らしさシート」を埋めると、その組織らしい、AIっぽくないチラシをHTMLで作る |
@@ -26,21 +27,23 @@ Claude Code で次の2行を実行します。
 /plugin install aidna@aidna
 ```
 
-3つのスキルがまとめて入ります。
+4つのスキル（入口の aidna と、check・fix・profile）がまとめて入ります。
 
 手動で入れる場合は、`skills/` の中の各フォルダを `~/.claude/skills/` にコピーしてください。
 
 ### Claude.ai（Web・アプリ）
 
-1. [dist/](dist/) から使いたいスキルのzipをダウンロード（`aidna-check.zip` / `aidna-fix.zip` / `aidna-profile.zip`）
+1. [dist/](dist/) からzipをダウンロード（`aidna.zip` / `aidna-check.zip` / `aidna-fix.zip` / `aidna-profile.zip`）
 2. Claude.ai の **設定 → 機能 → スキル** でzipをアップロード
-3. 3つとも入れるのがおすすめです
+3. 4つとも入れるのがおすすめです
 
 > チラシを画像やPDFに書き出すには、コードを実行できる環境が必要です。使えない環境では、HTMLファイルが渡されるので、ブラウザで開いて「印刷 → PDFに保存」してください。
 
 ---
 
 ## 使い方
+
+**迷ったら `/aidna`** と打つだけでOKです。「測る・消す・作る」から選べます（Claude Code では `/aidna:aidna` と表示されることがあります）。もちろん「このチラシAIっぽい？」「チラシ作りたい」と普通に話しかけても、自動で使われます。
 
 ### 1. AIっぽさを測る（aidna-check）
 
