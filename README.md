@@ -144,6 +144,10 @@ A4たて
 
 ---
 
+## 同梱フォント
+
+aidna-profile には、無料フォント5書体（Zen Maru Gothic / M PLUS Rounded 1c / Dela Gothic One / Shippori Mincho B1 / Klee One、いずれも SIL Open Font License 1.1）を、よく使う漢字に絞って同梱しています。らしさシートの「文字の感じ」に合わせて、見出しの書体を選びます。詳しくは [skills/aidna-profile/fonts/README.md](skills/aidna-profile/fonts/README.md)。
+
 ## どうやって作ったか
 
 熟練者の判断を式に落とし込む **ポリシーキャプチャリング**（Brunswik のレンズモデル）の手法を使いました。

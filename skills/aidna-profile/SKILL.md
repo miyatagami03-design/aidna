@@ -63,7 +63,7 @@ HTMLで組むと出やすい「Webサイトのテンプレートっぽさ」も�
 - 頼まれていない締めの一言（「おかげさまで〇年。これからも…」）
 
 ### シートの見た目を最優先で再現する
-- 「いつものレイアウト」「文字の感じ」が書いてあれば、それを一番に守る。例：「黒板のような手書きの価格表」なら黒板風の面に価格表を組む、「丸い、やわらかい」なら丸ゴシック（Zen Maru Gothic など）を使う。
+- 「いつものレイアウト」「文字の感じ」が書いてあれば、それを一番に守る。例：「黒板のような手書きの価格表」なら黒板風の面に価格表を組む、「丸い、やわらかい」なら同梱の丸ゴシック（Zen Maru Gothic）を使う。
 - 写真が添付されたら、必ず大きく使う。
 - 迷ったら「その組織の人が、自分たちの道具で作ったらどうなるか」を想像して組む。
 
@@ -71,7 +71,25 @@ HTMLで組むと出やすい「Webサイトのテンプレートっぽさ」も�
 
 ### 形
 - 1ファイルのHTML。A4縦なら `@page{size:A4;margin:0}`、本体は 210mm×297mm、寸法はmmで指定する。
-- 日本語フォントは環境にあるもの（Noto Sans CJK JP / Noto Serif CJK JP など）。見出しに明朝の太字、要項にゴシック、の組み合わせが使いやすい。
+
+### フォント（ここで差がつく）
+- このスキルの `fonts/` フォルダに、無料フォント（SIL OFL）が入っている。作業環境からは外のサイトのフォントを読み込めないことが多いので、**Google Fontsのリンクは使わず、同梱フォントを使う**。
+- 使い方：`fonts/` フォルダを、作るHTMLと同じフォルダにコピーし、`@font-face` で読み込む。
+  ```css
+  @font-face{font-family:"Zen Maru Gothic";src:url(fonts/ZenMaruGothic-Bold.woff);font-weight:700}
+  @font-face{font-family:"Zen Maru Gothic";src:url(fonts/ZenMaruGothic-Black.woff);font-weight:900}
+  ```
+- **見出し用を1つ選ぶ**。シートの「文字の感じ」「呼びかけの調子」「どんな組織か」から決める。
+  | 雰囲気 | 見出しの書体（ファイル） |
+  |---|---|
+  | 丸い・やわらかい・子ども・食べもの | Zen Maru Gothic（ZenMaruGothic-Bold / -Black） |
+  | 丸いけど少しかっちり・学校・研究室 | M PLUS Rounded 1c（MPLUSRounded1c-Bold / -Black） |
+  | 極太・元気・スポーツ・セール・お祭り | Dela Gothic One（DelaGothicOne-Regular） |
+  | 品がある・老舗・町工場・和の題材・合言葉 | Shippori Mincho B1（ShipporiMinchoB1-ExtraBold） |
+  | 手書き・黒板・店主のひとこと | Klee One（KleeOne-SemiBold） |
+- 本文と要項は、環境にある Noto Sans CJK JP。**書体は見出し用＋本文用の2つまで**（手書き風のひとことを足すときだけ3つ）。
+- 見出しは `font-feature-settings:"palt"` で字間を詰め、大きさの差をはっきりつける。
+- 書き出したPNGで、見出しが選んだ書体になっているか必ず確かめる。Notoのままなら読み込みに失敗しているので、パスを直す。
 
 ### 組み方
 - **主役は1つ**。一番大きい要素は1つだけにし、ほかは明確に小さくする。全部を大きくしない。
