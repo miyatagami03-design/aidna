@@ -150,6 +150,13 @@ A4たて
 それぞれに「スキルを使わない版」と「使う版」のプロンプトもあるので、比べて試せます。
 写真は Unsplash の無料写真を使いました。出どころは [photos_sources.txt](examples/sheets/photos_sources.txt) にあります（写真そのものは含めていません）。
 
+この4つのシートから aidna-profile で作ったチラシです（[examples/flyers/](examples/flyers/)）。
+
+| 町のパン屋 | 大学の研究室 | 少年サッカー | 町工場 |
+|---|---|---|---|
+| ![こむぎ屋ベーカリー](examples/flyers/01_pan.png) | ![ひかり材料研究室](examples/flyers/02_lab.png) | ![かわせみFC](examples/flyers/03_soccer.png) | ![ねじまき製作所](examples/flyers/04_factory.png) |
+| 黒板の面 | 端の目盛り | 極太の文字と写真 | 縦書きの合言葉 |
+
 ## 同梱フォント
 
 aidna-profile には、無料フォント5書体（Zen Maru Gothic / M PLUS Rounded 1c / Dela Gothic One / Shippori Mincho B1 / Klee One、いずれも SIL Open Font License 1.1）を、よく使う漢字に絞って同梱しています。らしさシートの「文字の感じ」に合わせて、見出しの書体を選びます。詳しくは [skills/aidna-profile/fonts/README.md](skills/aidna-profile/fonts/README.md)。
